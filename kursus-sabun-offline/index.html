@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073b91">
+  <title>Kursus Sabun Offline & Kelas Praktik | Bandar Deterjen</title>
+  <meta name="description" content="Ikuti kursus sabun offline Bandar Deterjen. Belajar formulasi dan praktik membuat sabun batangan, sabun cuci piring, deterjen, parfum laundry, dan produk kimia rumah tangga. Bisa di tempat peserta dan setiap peserta mendapat sertifikat.">
+  <meta name="keywords" content="kursus sabun offline, kursus membuat sabun, pelatihan formulasi sabun, kursus sabun berkelompok, pelatihan UMKM, Bandar Deterjen">
+  <meta property="og:title" content="Kursus Sabun Offline Bandar Deterjen">
+  <meta property="og:description" content="Belajar formulasi dan praktik membuat produk sabun sendiri. Kelas fleksibel, bisa di tempat peserta, setiap peserta mendapat sertifikat.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/kursus-sabun-offline.png">
+  <style>
+    :root {
+      --blue:#073b91; --blue2:#0b55bd; --orange:#f58220; --yellow:#ffd43b;
+      --ink:#17243a; --muted:#64748b; --pale:#f3f7ff; --line:#e3eaf5;
+      --white:#fff; --shadow:0 18px 45px rgba(7,59,145,.12); --radius:22px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{background:var(--blue);color:#fff;font-size:13px;padding:8px 0}
+    .topbar .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;color:var(--blue);font-weight:900;letter-spacing:.3px}
+    .brand img{width:48px;height:48px;object-fit:contain;background:var(--blue);border-radius:50%;padding:5px}
+    .brand small{display:block;font-size:11px;letter-spacing:.4px;color:#52627a;font-weight:700;margin-top:-3px}
+    .links{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:700;color:#334155}
+    .links a:hover{color:var(--orange)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;padding:13px 21px;background:var(--orange);color:#fff;font-weight:850;box-shadow:0 8px 20px rgba(245,130,32,.23);transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(.97)}
+    .btn.blue{background:var(--blue);box-shadow:0 8px 20px rgba(7,59,145,.2)}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:12px;padding:9px 12px;color:var(--blue);font-weight:800}
+    .hero{padding:66px 0 60px;background:radial-gradient(circle at 85% 10%,#eaf2ff 0,transparent 32%),linear-gradient(180deg,#f8fbff 0%,#fff 100%);overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:48px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff2e7;color:#b94d00;border:1px solid #ffd4b3;padding:7px 13px;border-radius:999px;font-size:12px;font-weight:900;letter-spacing:.5px;text-transform:uppercase}
+    h1{font-size:clamp(38px,5.2vw,62px);line-height:1.06;letter-spacing:-2px;color:var(--blue);margin:18px 0}
+    h1 span{color:var(--orange)}
+    .lead{font-size:18px;color:#475569;max-width:620px;margin:0 0 25px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:27px;color:#52627a;font-size:13px;font-weight:700}
+    .trust span{display:flex;align-items:center;gap:7px}
+    .tick{width:20px;height:20px;display:inline-grid;place-items:center;border-radius:50%;background:#e5f7ed;color:#13834b;font-weight:900}
+    .hero-art{position:relative}
+    .hero-art img{width:100%;border-radius:24px;box-shadow:var(--shadow);border:5px solid #fff}
+    .float-note{position:absolute;left:-22px;bottom:24px;background:#fff;padding:14px 18px;border-radius:16px;box-shadow:var(--shadow);font-weight:850;color:var(--blue);max-width:205px}
+    .float-note strong{display:block;color:var(--orange);font-size:22px}
+    section{padding:76px 0}
+    .section-head{text-align:center;max-width:760px;margin:0 auto 38px}
+    .kicker{color:var(--orange);font-size:12px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase}
+    h2{font-size:clamp(28px,3.6vw,42px);line-height:1.15;letter-spacing:-1px;color:var(--blue);margin:9px 0 13px}
+    .section-head p{color:var(--muted);margin:0;font-size:16px}
+    .benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .benefit,.topic,.step,.info-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:23px;box-shadow:0 8px 24px rgba(20,50,90,.045)}
+    .ico{width:48px;height:48px;border-radius:15px;background:#eaf1ff;color:var(--blue);display:grid;place-items:center;font-size:23px;margin-bottom:15px}
+    .benefit h3,.topic h3{margin:0 0 7px;color:var(--blue);font-size:17px}
+    .benefit p,.topic p,.step p,.info-card p{margin:0;color:var(--muted);font-size:14px}
+    .topics{background:var(--pale)}
+    .topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .topic{padding:20px;display:flex;gap:14px;align-items:flex-start}
+    .topic .ico{flex:0 0 44px;width:44px;height:44px;margin:0;border-radius:13px;font-size:20px}
+    .topic h3{font-size:16px}
+    .topic p{font-size:13px}
+    .flex-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+    .blue-panel{background:var(--blue);color:#fff;border-radius:26px;padding:34px;position:relative;overflow:hidden}
+    .blue-panel:after{content:"";position:absolute;width:210px;height:210px;border:28px solid rgba(255,255,255,.08);border-radius:50%;right:-70px;bottom:-100px}
+    .blue-panel h2{color:#fff}
+    .blue-panel p{color:#dce8ff}
+    .check-list{padding:0;list-style:none;margin:22px 0 0;display:grid;gap:12px}
+    .check-list li{display:flex;gap:10px;align-items:flex-start;color:#fff;font-weight:650}
+    .check-list b{color:var(--yellow)}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .step .num{font-size:13px;font-weight:900;color:var(--orange);letter-spacing:1px}
+    .step h3{color:var(--blue);margin:7px 0;font-size:18px}
+    .certificate{background:linear-gradient(135deg,#fff8e9,#fff);border:1px solid #f5dfad;border-radius:24px;padding:30px;display:flex;gap:22px;align-items:center}
+    .cert-icon{width:78px;height:78px;flex:0 0 78px;border-radius:50%;display:grid;place-items:center;background:var(--yellow);color:#704600;font-size:36px}
+    .certificate h3{margin:0 0 5px;color:var(--blue);font-size:21px}
+    .certificate p{margin:0;color:#586579}
+    .location{background:#f7faff}
+    .location-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .info-card{padding:26px}
+    .info-card h3{margin:0 0 8px;color:var(--blue)}
+    .cta{padding:65px 0;background:var(--blue);color:#fff;text-align:center;position:relative;overflow:hidden}
+    .cta h2{color:#fff}
+    .cta p{color:#dce8ff;max-width:680px;margin:0 auto 24px}
+    .cta .btn{background:var(--yellow);color:#17335f;box-shadow:none}
+    footer{background:#062d70;color:#dbe7ff;padding:30px 0;font-size:13px}
+    footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    footer strong{color:#fff}
+    .wa-float{position:fixed;right:18px;bottom:18px;z-index:30;background:#16a34a;color:#fff;border-radius:999px;padding:13px 18px;font-weight:900;box-shadow:0 10px 28px rgba(0,0,0,.2)}
+    .small{font-size:12px;color:var(--muted)}
+    @media(max-width:900px){
+      .hero-grid,.flex-grid{grid-template-columns:1fr}
+      .hero-art{max-width:700px;margin:0 auto}
+      .benefits{grid-template-columns:repeat(2,1fr)}
+      .topic-grid{grid-template-columns:repeat(2,1fr)}
+      .links{gap:14px}
+    }
+    @media(max-width:680px){
+      .container{width:min(100% - 30px,560px)}
+      .topbar .container{justify-content:center;text-align:center}
+      .nav{height:68px}
+      .brand img{width:42px;height:42px}
+      .menu-btn{display:block}
+      .links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:18px 22px 22px;flex-direction:column;align-items:stretch}
+      .links.open{display:flex}
+      .links .btn{text-align:center}
+      .hero{padding:42px 0}
+      h1{letter-spacing:-1.3px}
+      .lead{font-size:16px}
+      .float-note{left:8px;bottom:8px;padding:10px 13px;font-size:12px}
+      .float-note strong{font-size:18px}
+      section{padding:55px 0}
+      .benefits,.topic-grid,.steps,.location-grid{grid-template-columns:1fr}
+      .benefit{padding:20px}
+      .certificate{align-items:flex-start;padding:22px;gap:15px}
+      .cert-icon{width:58px;height:58px;flex-basis:58px;font-size:27px}
+      .certificate h3{font-size:18px}
+      .blue-panel{padding:26px}
+      .wa-float{right:12px;bottom:12px;padding:11px 15px;font-size:13px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>Pelatihan formulasi & praktik produk sabun</span>
+      <span>WhatsApp: 085773009666</span>
+    </div>
+  </div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#beranda" aria-label="Bandar Deterjen">
+        <img src="assets/logo-bandar-putih.png" alt="Logo Bandar Deterjen">
+        <span>BANDAR DETERJEN<small>Sahabat Usaha Anda</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰ Menu</button>
+      <nav class="links" id="navLinks">
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#materi">Pilihan Materi</a>
+        <a href="#lokasi">Lokasi Kelas</a>
+        <a href="#sertifikat">Sertifikat</a>
+        <a class="btn" href="https://wa.me/6285773009666?text=Halo%20Bandar%20Deterjen%2C%20saya%20ingin%20bertanya%20tentang%20kursus%20sabun%20offline." target="_blank" rel="noopener">Konsultasi Kelas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Kelas offline • Teori + praktik langsung</span>
+          <h1>Kursus Sabun Offline <span>dengan Kelas Praktik</span></h1>
+          <p class="lead">Belajar formulasi, mengenal fungsi bahan baku, dan praktik membuat produk sabun bersama instruktur Bandar Deterjen. Cocok untuk pemula, calon wirausaha, UMKM, komunitas, dan kelompok belajar.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://wa.me/6285773009666?text=Halo%20Bandar%20Deterjen%2C%20saya%20ingin%20konsultasi%20kursus%20sabun%20offline." target="_blank" rel="noopener">Daftar / Tanya Jadwal ↗</a>
+            <a class="btn blue" href="#materi">Lihat Pilihan Materi</a>
+          </div>
+          <div class="trust">
+            <span><i class="tick">✓</i> Bisa pilih satu atau beberapa materi</span>
+            <span><i class="tick">✓</i> Sertifikat setiap peserta</span>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/kursus-sabun-offline.png" alt="Ilustrasi kelas praktik kursus sabun Bandar Deterjen">
+          <div class="float-note"><strong>Praktik langsung</strong>Belajar bersama dalam kelas kelompok</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="keunggulan">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Belajar lebih terarah</div>
+          <h2>Bukan Hanya Teori, Peserta Ikut Praktik</h2>
+          <p>Pelatihan dirancang agar peserta memahami tahapan pembuatan produk dan mengenal dasar formulasi yang dapat dikembangkan lebih lanjut.</p>
+        </div>
+        <div class="benefits">
+          <article class="benefit"><div class="ico">🧪</div><h3>Belajar Formulasi</h3><p>Mengenal bahan baku, fungsi setiap bahan, dan prinsip penyusunan formula.</p></article>
+          <article class="benefit"><div class="ico">🧤</div><h3>Praktik Produksi</h3><p>Mengikuti proses pembuatan produk sesuai materi yang dipilih.</p></article>
+          <article class="benefit"><div class="ico">👥</div><h3>Kelas Fleksibel</h3><p>Bisa diselenggarakan untuk kelompok belajar, komunitas, dan UMKM.</p></article>
+          <article class="benefit"><div class="ico">📜</div><h3>Sertifikat Peserta</h3><p>Setiap peserta memperoleh sertifikat atas nama masing-masing.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="topics" id="materi">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Materi pelatihan</div>
+          <h2>Pilih Satu atau Gabungkan Beberapa Materi</h2>
+          <p>Materi dapat disesuaikan dengan kebutuhan kelompok, tujuan belajar, waktu, serta kesiapan praktik.</p>
+        </div>
+        <div class="topic-grid">
+          <article class="topic"><div class="ico">🧼</div><div><h3>Sabun Batangan</h3><p>Termasuk pilihan praktik sabun batangan kopi.</p></div></article>
+          <article class="topic"><div class="ico">🍽️</div><div><h3>Sabun Cuci Piring</h3><p>Belajar formulasi dan proses pencampuran.</p></div></article>
+          <article class="topic"><div class="ico">🫧</div><div><h3>Deterjen Cair Laundry</h3><p>Pengenalan bahan dan proses produksi deterjen cair.</p></div></article>
+          <article class="topic"><div class="ico">🧺</div><div><h3>Deterjen Bubuk</h3><p>Dasar formulasi dan teknik pencampuran bubuk.</p></div></article>
+          <article class="topic"><div class="ico">🌸</div><div><h3>Softener & Parfum Laundry</h3><p>Materi pelembut dan pewangi untuk kebutuhan laundry.</p></div></article>
+          <article class="topic"><div class="ico">👕</div><div><h3>Pewangi & Pelicin Setrika</h3><p>Belajar produk pendukung proses menyetrika pakaian.</p></div></article>
+          <article class="topic"><div class="ico">🧴</div><div><h3>Handsoap</h3><p>Formulasi sabun cair untuk mencuci tangan.</p></div></article>
+          <article class="topic"><div class="ico">🚗</div><div><h3>Sampo Mobil / Motor</h3><p>Materi produk pembersih kendaraan.</p></div></article>
+          <article class="topic"><div class="ico">🧹</div><div><h3>Karbol & Sabun Pel Lantai</h3><p>Materi produk kebersihan rumah dan lingkungan.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container flex-grid">
+        <div class="blue-panel">
+          <div class="kicker" style="color:#ffd43b">Untuk kelompok dan komunitas</div>
+          <h2>Pelatihan Bisa Diadakan di Tempat Peserta</h2>
+          <p>Bandar Deterjen dapat datang ke lokasi kelompok peserta untuk menyelenggarakan kelas offline, selama tersedia ruangan yang cukup luas dan sesuai untuk kegiatan belajar serta praktik.</p>
+          <ul class="check-list">
+            <li><b>✓</b> Ruangan cukup luas untuk seluruh peserta</li>
+            <li><b>✓</b> Meja atau area kerja untuk praktik</li>
+            <li><b>✓</b> Akses air bersih dan listrik sesuai kebutuhan</li>
+            <li><b>✓</b> Lokasi dan jadwal disepakati sebelumnya</li>
+          </ul>
+        </div>
+        <div>
+          <div class="kicker">Alur pelatihan</div>
+          <h2>Bagaimana Kelas Berlangsung?</h2>
+          <div class="steps">
+            <article class="step"><div class="num">LANGKAH 01</div><h3>Konsultasi Materi</h3><p>Tentukan pilihan materi, jumlah peserta, lokasi, dan waktu pelatihan melalui WhatsApp.</p></article>
+            <article class="step"><div class="num">LANGKAH 02</div><h3>Persiapan Kelas</h3><p>Rundown, kebutuhan bahan, perlengkapan, dan fasilitas lokasi disepakati sebelum hari pelaksanaan.</p></article>
+            <article class="step"><div class="num">LANGKAH 03</div><h3>Belajar & Praktik</h3><p>Peserta mengikuti penjelasan, praktik pembuatan, evaluasi, dan sesi tanya jawab.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sertifikat" style="padding-top:10px">
+      <div class="container">
+        <div class="certificate">
+          <div class="cert-icon">✦</div>
+          <div>
+            <h3>Setiap Peserta Mendapatkan Sertifikat</h3>
+            <p>Sertifikat pelatihan diberikan kepada setiap peserta atas nama masing-masing, sesuai keikutsertaan dan materi pelatihan yang diikuti.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="location" id="lokasi">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Lokasi dan penyelenggaraan</div>
+          <h2>Kelas Bisa Disesuaikan dengan Kebutuhan Anda</h2>
+          <p>Pelatihan tersedia untuk individu maupun kelompok. Untuk kelas di lokasi peserta, konsultasikan terlebih dahulu jarak, fasilitas, jumlah peserta, dan pilihan materi.</p>
+        </div>
+        <div class="location-grid">
+          <article class="info-card"><h3>🏫 Kelas Offline</h3><p>Belajar tatap muka bersama instruktur dengan sesi teori, demonstrasi, praktik, dan diskusi.</p></article>
+          <article class="info-card"><h3>📍 Kelas di Lokasi Peserta</h3><p>Instruktur dapat datang ke tempat peserta apabila tersedia ruangan yang memadai untuk kegiatan belajar dan praktik. Biaya perjalanan atau akomodasi, jika diperlukan, dibahas saat penawaran.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Cocok untuk siapa?</div>
+          <h2>Mulai dari Belajar hingga Mengembangkan Usaha</h2>
+          <p>Kelas dapat diikuti oleh peserta dengan latar belakang dan tujuan yang beragam.</p>
+        </div>
+        <div class="benefits">
+          <article class="benefit"><div class="ico">🌱</div><h3>Pemula</h3><p>Belum pernah membuat sabun dan ingin mempelajari dasarnya.</p></article>
+          <article class="benefit"><div class="ico">🏪</div><h3>Calon UMKM</h3><p>Ingin mengeksplorasi peluang usaha produk kebersihan.</p></article>
+          <article class="benefit"><div class="ico">🤝</div><h3>Komunitas</h3><p>Kelompok yang ingin belajar dan praktik bersama.</p></article>
+          <article class="benefit"><div class="ico">📚</div><h3>Lembaga / Organisasi</h3><p>Program pelatihan keterampilan dan pemberdayaan.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="kontak">
+      <div class="container">
+        <div class="kicker" style="color:#ffd43b">Konsultasikan kelas Anda</div>
+        <h2>Siap Belajar Membuat Produk Sabun?</h2>
+        <p>Ceritakan materi yang ingin dipelajari, jumlah peserta, dan lokasi pelatihan. Bandar Deterjen akan membantu menyiapkan pilihan program dan penawaran yang sesuai.</p>
+        <a class="btn" href="https://wa.me/6285773009666?text=Halo%20Bandar%20Deterjen%2C%20saya%20tertarik%20mengadakan%20kursus%20sabun%20offline.%0A%0AMateri%20yang%20diminati%3A%20%0AJumlah%20peserta%3A%20%0ALokasi%3A%20%0ARencana%20tanggal%3A" target="_blank" rel="noopener">Hubungi WhatsApp 085773009666 ↗</a>
+        <p class="small" style="color:#dce8ff;margin-top:18px">BANDAR DETERJEN • Sahabat Usaha Anda</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div><strong>BANDAR DETERJEN</strong><br>Sahabat Usaha Anda</div>
+      <div>WhatsApp: 085773009666<br>Website: www.bandardeterjen.com</div>
+      <div>© <span id="year"></span> Bandar Deterjen. All rights reserved.</div>
+    </div>
+  </footer>
+  <a class="wa-float" href="https://wa.me/6285773009666?text=Halo%20Bandar%20Deterjen%2C%20saya%20ingin%20bertanya%20tentang%20kursus%20sabun%20offline." target="_blank" rel="noopener" aria-label="Chat WhatsApp">☏ WhatsApp</a>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
